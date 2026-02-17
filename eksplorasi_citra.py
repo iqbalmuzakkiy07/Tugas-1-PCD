@@ -4,10 +4,10 @@ import matplotlib.pyplot as plt
 import os
 
 # ==========================================================
-# 1. MEMBACA CITRA (FOTO YANG KAMU UPLOAD)
+# 1. MEMBACA CITRA 
 # ==========================================================
 
-image_path = "image.jpeg"   # Ganti jika nama file berbeda
+image_path = "image.jpeg"   
 
 img = cv2.imread(image_path)
 
